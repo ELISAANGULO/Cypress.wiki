@@ -12,3 +12,14 @@ Para el presupuesto se tiene lo siguiente:
 * Finalmente, 400 horas/máquina en Amazon AWS
 
 Si se quiere saber mas sobre el desarrollo de la estrategia de acuerdo a la implementacion por favor <a href="">Estrategia I</a> y <a href="">Estrategia II</a>
+
+## Analisis
+EN el desarrollo con la herramientas se evidencio lo siguiente:
+### Ventajas
+<ol>
+<li> Durante el desarrollo de cypress se pudo evidenciar que puede recorre una secuencias de pasos y probarlos de acuerdo a las indicaciones</li>
+</ol>
+### Descentajas
+<ol>
+<li>Dependiendo de la maquina este proceso puede quedarse colgado si no se especifican tiempos de espera , haciendo la herramiento tome bastante tiempo en procesos que manualmente puede tardar menos</li>
+</ol>
