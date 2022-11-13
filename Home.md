@@ -12,4 +12,4 @@ Para el presupuesto se tiene lo siguiente:
 * Se cuenta con  un ingeniero automatizador junior (30 horas/persona).
 * Finalmente, 400 horas/máquina en Amazon AWS
 
-Si se quiere saber mas sobre el desarrollo de la estrategia de acuerdo a la implementacion por favor <a href="">Click Aqui</a>
+Si se quiere saber mas sobre el desarrollo de la estrategia de acuerdo a la implementacion por favor <a href="">Estrategia I</a> y <a href="">Estrategia II</a>
