@@ -20,7 +20,9 @@ EN el desarrollo con la herramientas se evidencio lo siguiente:
 <li> Durante el desarrollo de cypress se pudo evidenciar que puede recorre una secuencias de pasos y probarlos de acuerdo a las indicaciones</li>
 <li>Al ser un herramienta de automacizacion puede facilitar la validacion de varias funcionalidades horas/maquina que depronto al realizarlas manualmente puede tardar mas tiempo de acuerdo a las horas/persona</li>
 </ol>
+
 ### Descentajas
 <ol>
 <li>Dependiendo de la maquina este proceso puede quedarse colgado si no se especifican tiempos de espera , haciendo la herramiento tome bastante tiempo en procesos que manualmente puede tardar menos</li>
+<li> Al momento del desarrollo el codigo se puede volver muy extenso debido a que toca ser especifico en cada etiqueta de HTML con sus clases, u atributos</li>
 </ol>
