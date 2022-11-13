@@ -22,6 +22,7 @@ EN el desarrollo con la herramientas se evidencio lo siguiente:
 <li>Al ser un herramienta de automacizacion puede facilitar la validacion de varias funcionalidades horas/maquina que depronto al realizarlas manualmente puede tardar mas tiempo de acuerdo a las horas/persona</li>
 <li>Al implementar los patrones give when then, nos da aconocer muchas veces que queremos esperar de los procesos que la maquina realiza en sus validaciones</li>
 <li>Al implementar el patron page object nos ayuda a la organizacion del codigo y a su entendimiento para un desarrollo de pruebas mas entendible</li>
+<li>Con esta herramienta les permite tener conexion con el navegador, y se puede realizar las pruebas teniendo en cuentas los atributos de la etiqueta</li>
 </ol>
 
 ### Descentajas
