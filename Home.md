@@ -11,13 +11,14 @@ Para el presupuesto se tiene lo siguiente:
 * Se cuenta con  un ingeniero automatizador junior (30 horas/persona).
 * Finalmente, 400 horas/máquina en Amazon AWS
 
-Si se quiere saber mas sobre el desarrollo de la estrategia de acuerdo a la implementacion por favor <a href="">Estrategia I</a> y <a href="">Estrategia II</a>
+Si se quiere saber mas sobre el desarrollo de la estrategia de acuerdo a la implementacion por favor dirigirse a los siguientes enlaces <a href="">Estrategia I</a> y <a href="">Estrategia II</a>
 
 ## Analisis
 EN el desarrollo con la herramientas se evidencio lo siguiente:
 ### Ventajas
 <ol>
 <li> Durante el desarrollo de cypress se pudo evidenciar que puede recorre una secuencias de pasos y probarlos de acuerdo a las indicaciones</li>
+<li>Al ser un herramienta de automacizacion puede facilitar la validacion de varias funcionalidades 
 </ol>
 ### Descentajas
 <ol>
