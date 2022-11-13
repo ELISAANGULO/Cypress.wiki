@@ -30,4 +30,5 @@ EN el desarrollo con la herramientas se evidencio lo siguiente:
 <li>Si se toman atributos que son variables en el HTML como el id, esto puede causar que el validacion no funciones , provocando demoras de tiempo para observar las funcionalidades </li>
 <li>En caso de crear pruebas ligadas una con la otra, en caso de haber definido un mala etiqueta, probocara que la prueba para y no continua con las demas</li>
 <li>Dependiendo de la maquina y de la prueba, el proceso puede ser demorado o no </li>
+<li> No se pueden ejecutar pruebas al mismo tiempo</li>
 </ol>
