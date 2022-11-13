@@ -11,3 +11,5 @@ Para el presupuesto se tiene lo siguiente:
 * 500  USD para contratación  de  servicios  de  outsourcing  de  pruebas
 * Se cuenta con  un ingeniero automatizador junior (30 horas/persona).
 * Finalmente, 400 horas/máquina en Amazon AWS
+
+Si se quiere saber mas sobre el desarrollo de la estrategia de acuerdo a la implementacion por favor <a href="">Click Aqui</a>
