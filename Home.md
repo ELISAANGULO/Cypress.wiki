@@ -27,4 +27,6 @@ EN el desarrollo con la herramientas se evidencio lo siguiente:
 <li>Dependiendo de la maquina este proceso puede quedarse colgado si no se especifican tiempos de espera , haciendo la herramiento tome bastante tiempo en procesos que manualmente puede tardar menos</li>
 <li> Al momento del desarrollo el codigo se puede volver muy extenso debido a que toca ser especifico en cada etiqueta de HTML con sus clases, u atributos</li>
 <li>Si se toman atributos que son variables en el HTML como el id, esto puede causar que el validacion no funciones , provocando demoras de tiempo para observar las funcionalidades </li>
+<li>En caso de crear pruebas ligadas una con la otra, en caso de haber definido un mala etiqueta, probocara que la prueba para y no continua con las demas</li>
+<li>Dependiendo de la maquina y de la prueba, el proceso puede ser demorado o no </li>
 </ol>
