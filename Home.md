@@ -4,6 +4,8 @@ Para el desarrollo de esta actividad de pruebas realizadas teniendo en cuenta lo
 
 Los presupuestos de las estrategias que se tenia fueron los siguientes:
 ## Presupuesto I
+* Tres ingenieros automatizadores junior (50 horas/persona)
+* 200 horas/máquina en Amazon AWS. 
 ## Presupuesto II
 Para el presupuesto se tiene lo siguiente:
 * 500  USD para contratación  de  servicios  de  outsourcing  de  pruebas
