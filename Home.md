@@ -18,7 +18,7 @@ EN el desarrollo con la herramientas se evidencio lo siguiente:
 ### Ventajas
 <ol>
 <li> Durante el desarrollo de cypress se pudo evidenciar que puede recorre una secuencias de pasos y probarlos de acuerdo a las indicaciones</li>
-<li>Al ser un herramienta de automacizacion puede facilitar la validacion de varias funcionalidades 
+<li>Al ser un herramienta de automacizacion puede facilitar la validacion de varias funcionalidades horas/maquina que depronto al realizarlas manualmente puede tardar mas tiempo de acuerdo a las horas/persona</li>
 </ol>
 ### Descentajas
 <ol>
