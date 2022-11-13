@@ -1,8 +1,7 @@
 <h1 align="center">Pruebas con Cypress</h1>
 
-Para el desarrollo de esta actividad de pruebas realizadas teniendo en cuenta los patrones de diseño give, when then y page object se baso de acuerdo a unas estrategias plasmadas anteriormente:
-
-Los presupuestos de las estrategias que se tenia fueron los siguientes:
+Para el desarrollo de esta actividad de pruebas realizadas teniendo en cuenta los patrones de diseño give, when then y page object. Asi mismo se ha tenido en cuenta dos estrategias para esta implementacion.
+Los presupuestos de las estrategias que se tienen son los siguientes:
 ## Presupuesto I
 * Tres ingenieros automatizadores junior (50 horas/persona)
 * 200 horas/máquina en Amazon AWS. 
